@@ -1,4 +1,4 @@
 playwright==1.62.*
-httpx==0.28.*
+httpx==0.29.*
 pydantic==2.*
 python-dotenv==1.2.*
